@@ -1,0 +1,36 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.d1 {
+  background-color: orange;
+  text-align: center;
+}
+.img1 {
+  height: 25px;
+  width: 25px;
+}
+h1 {
+  display: inline;
+}
+.grid {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 10px;
+  margin-top: 20px;
+}
+.num{
+  background-color: orange;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  text-align: center;
+  padding: 3px;
+
+}
+ .lie{
+  align-items: center ;
+  display: flex;
+} 
+

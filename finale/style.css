@@ -1,0 +1,103 @@
+*{
+  font-family: 'Nunito', sans-serif;
+  margin:0; 
+  padding:0;
+  box-sizing: border-box;
+  text-transform: capitalize;
+  outline: none; border:none;
+  text-decoration: none;
+  transition: all .2s linear;
+}
+.T{
+    color: #da70d6;
+}
+.menu{
+    background-color: #333;
+    height: 60px;
+    color: white;
+    display: flex;
+align-items: center;
+gap: 10px;
+position: fixed;
+ left: 0; right: 0; 
+text-align: center;
+justify-content: space-around;
+}
+.navbar a{
+   
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    
+    
+    
+}
+video{
+     /* position: absolute;
+  top:0; left: 0;
+  z-index: 1; */
+  height: 100%;
+  width:100%;
+  object-fit: cover;
+}
+
+.booking span{
+        font-size: 3.5rem;
+    background: rgba(255, 165, 0, .2);
+    color: #da70d6;
+    border-radius: .5rem;
+    padding: .2rem 1rem;
+}
+.booking .space{
+    background: none;
+}
+.booking{
+ text-align: center;
+     margin-top: 20px;
+}
+.books{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 1.5rem;
+    align-items: center;
+}
+.books img{
+margin-left: 100px;
+width: 90vh;
+} 
+.form input{
+    border: solid .1rem rgba(0, 0, 0, .1);
+    padding: 10px;
+    width: 100%;
+    color: #333;
+   
+}
+.form{
+    width: 78vh;
+    height: 75vh;
+    padding: 10px;
+    margin-right: 100px;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    box-shadow: 2px 1px 9px 0px black;
+    border-radius: 5px;
+    padding: 20px;
+}
+.form h3{
+    color: #666;
+}
+.but{
+    display: inline-block;
+    margin-top: 1rem;
+    background: #da70d6;
+    color: #fff;
+    padding: 8px 20px;
+    border: .2rem solid #da70d6;
+    cursor: pointer;
+    font-size: 16px;
+}
+.Packages img{
+    height: 25rem;
+    width: 100%;
+    object-fit: cover;
+}

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="site-header">
+    <a class="logo" href="#home"><span>T</span>RAVEL</a>
+
+    <nav class="main-nav">
+      <a href="#home">Home</a>
+      <a href="#book">Book</a>
+      <a href="#packages">Packages</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#review">Review</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-icons" aria-label="Header icons">
+      <span class="search-icon" aria-hidden="true"></span>
+      <span class="user-icon" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="hero" id="home">
+
+    <video class="hero-video" autoplay muted loop>
+        <source src="./externalfiles/vid-2.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+        <h1>ADVENTURE IS WORTHWHILE</h1>
+        <p>Discover New Places With Us, Adventure Awaits</p>
+        <a href="#packages" class="btn">Discover More</a>
+    </div>
+
+</section>
+
+    
+    <section class="booking section" id="book">
+      <div class="booking-art image-slot">
+        <img src="./externalfiles/book-img.svg" alt="">
+      </div>
+      <form class="booking-form">
+        <label for="destination">Where To</label>
+        <input id="destination" type="text" placeholder="place name">
+
+        <label for="guests">How Many</label>
+        <input id="guests" type="number" placeholder="number of guests">
+
+        <label for="arrivals">Arrivals</label>
+        <input id="arrivals" type="date">
+
+        <label for="leaving">Leaving</label>
+        <input id="leaving" type="date">
+
+        <button class="btn" type="button">Book Now</button>
+      </form>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="section packages" id="packages">
+      <h2 class="section-title">PACKAGES</h2>
+      <div class="package-grid">
+        <article class="package-card">
+          <div class="package-image image-slot"><!-- IMAGE SPACE: Mumbai --></div>
+          <div class="package-info">
+            <h3><span class="pin">●</span> Mumbai</h3>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Veritatis, Nam!</p>
+            <div class="stars">★★★★☆</div>
+            <div class="price">$90.00 <del>$120.00</del></div>
+            <a href="#book" class="btn">Book Now</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image image-slot"><!-- IMAGE SPACE: Hawaii --></div>
+          <div class="package-info">
+            <h3><span class="pin">●</span> Hawaii</h3>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Veritatis, Nam!</p>
+            <div class="stars">★★★★☆</div>
+            <div class="price">$90.00 <del>$120.00</del></div>
+            <a href="#book" class="btn">Book Now</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image image-slot"><!-- IMAGE SPACE: Sydney --></div>
+          <div class="package-info">
+            <h3><span class="pin">●</span> Sydney</h3>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Veritatis, Nam!</p>
+            <div class="stars">★★★★☆</div>
+            <div class="price">$90.00 <del>$120.00</del></div>
+            <a href="#book" class="btn">Book Now</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image image-slot"><!-- IMAGE SPACE: Paris --></div>
+          <div class="package-info">
+            <h3><span class="pin">●</span> Paris</h3>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Veritatis, Nam!</p>
+            <div class="stars">★★★★☆</div>
+            <div class="price">$90.00 <del>$120.00</del></div>
+            <a href="#book" class="btn">Book Now</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image image-slot"><!-- IMAGE SPACE: Tokyo --></div>
+          <div class="package-info">
+            <h3><span class="pin">●</span> Tokyo</h3>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Veritatis, Nam!</p>
+            <div class="stars">★★★★☆</div>
+            <div class="price">$90.00 <del>$120.00</del></div>
+            <a href="#book" class="btn">Book Now</a>
+          </div>
+        </article>
+
+        <article class="package-card">
+          <div class="package-image image-slot"><!-- IMAGE SPACE: Egypt --></div>
+          <div class="package-info">
+            <h3><span class="pin">●</span> Egypt</h3>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Veritatis, Nam!</p>
+            <div class="stars">★★★★☆</div>
+            <div class="price">$90.00 <del>$120.00</del></div>
+            <a href="#book" class="btn">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <h2 class="section-title">SERVICES</h2>
+      <div class="service-grid">
+        <article class="service-item">
+          <div class="service-icon">▦</div><h3>Affordable Hotels</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit. Inventore Commodi Earum, Quis Voluptate Exercitationem Ut Minima Itaque Iusto Ipsum Corrupti!</p>
+        </article>
+        <article class="service-item">
+          <div class="service-icon">♜</div><h3>Food And Drinks</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit. Inventore Commodi Earum, Quis Voluptate Exercitationem Ut Minima Itaque Iusto Ipsum Corrupti!</p>
+        </article>
+        <article class="service-item">
+          <div class="service-icon">◀</div><h3>Safty Guide</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit. Inventore Commodi Earum, Quis Voluptate Exercitationem Ut Minima Itaque Iusto Ipsum Corrupti!</p>
+        </article>
+        <article class="service-item">
+          <div class="service-icon">◉</div><h3>Around The World</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit. Inventore Commodi Earum, Quis Voluptate Exercitationem Ut Minima Itaque Iusto Ipsum Corrupti!</p>
+        </article>
+        <article class="service-item">
+          <div class="service-icon">✈</div><h3>Fastest Travel</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit. Inventore Commodi Earum, Quis Voluptate Exercitationem Ut Minima Itaque Iusto Ipsum Corrupti!</p>
+        </article>
+        <article class="service-item">
+          <div class="service-icon">♟</div><h3>Adventures</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur, Adipisicing Elit. Inventore Commodi Earum, Quis Voluptate Exercitationem Ut Minima Itaque Iusto Ipsum Corrupti!</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <h2 class="section-title">GALLERY</h2>
+      <div class="gallery-grid">
+        <div class="gallery-card"><div class="gallery-image image-slot"><!-- IMAGE SPACE 1 --></div><a class="btn" href="#gallery">See More</a></div>
+        <div class="gallery-card"><div class="gallery-image image-slot"><!-- IMAGE SPACE 2 --></div><a class="btn" href="#gallery">See More</a></div>
+        <div class="gallery-card"><div class="gallery-image image-slot"><!-- IMAGE SPACE 3 --></div><a class="btn" href="#gallery">See More</a></div>
+        <div class="gallery-card"><div class="gallery-image image-slot"><!-- IMAGE SPACE 4 --></div><a class="btn" href="#gallery">See More</a></div>
+        <div class="gallery-card"><div class="gallery-image image-slot"><!-- IMAGE SPACE 5 --></div><a class="btn" href="#gallery">See More</a></div>
+        <div class="gallery-card"><div class="gallery-image image-slot"><!-- IMAGE SPACE 6 --></div><a class="btn" href="#gallery">See More</a></div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="review">
+      <h2 class="section-title">REVIEW</h2>
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="review-avatar image-slot"><!-- IMAGE SPACE: reviewer 1 --></div>
+          <h3>John Deo</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Ipsa Adipisci Quisquam Sunt Nesciunt Fugiat Odit Minus Illum Asperiores Dolorum Enim Sint Quod Ipsam Distinctio Molestias Consectetur Ducimus Beatae, Reprehenderit Exercitationem!</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="review-card">
+          <div class="review-avatar image-slot"><!-- IMAGE SPACE: reviewer 2 --></div>
+          <h3>John Deo</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Ipsa Adipisci Quisquam Sunt Nesciunt Fugiat Odit Minus Illum Asperiores Dolorum Enim Sint Quod Ipsam Distinctio Molestias Consectetur Ducimus Beatae, Reprehenderit Exercitationem!</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="review-card">
+          <div class="review-avatar image-slot"><!-- IMAGE SPACE: reviewer 3 --></div>
+          <h3>John Deo</h3>
+          <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Ipsa Adipisci Quisquam Sunt Nesciunt Fugiat Odit Minus Illum Asperiores Dolorum Enim Sint Quod Ipsam Distinctio Molestias Consectetur Ducimus Beatae, Reprehenderit Exercitationem!</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <h2 class="section-title">CONTACT</h2>
+      <div class="contact-content">
+        <div class="contact-art image-slot"><!-- IMAGE SPACE: contact illustration --></div>
+        <form class="contact-form">
+          <div class="input-row">
+            <input type="text" placeholder="name">
+            <input type="email" placeholder="email">
+          </div>
+          <div class="input-row">
+            <input type="tel" placeholder="number">
+            <input type="text" placeholder="subject">
+          </div>
+          <textarea placeholder="message"></textarea>
+          <button class="btn" type="button">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div><h3>About Us</h3><p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Assumenda Quas Magni Pariatur Est Accusantium Voluptas Enim Nemo Facilis Sit Debitis.</p></div>
+      <div><h3>Branch Locations</h3><a href="#contact">Nigeria</a><a href="#contact">USA</a><a href="#contact">Germany</a><a href="#contact">Australia</a></div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#book">Book</a><a href="#packages">Packages</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#review">Review</a><a href="#contact">Contact</a></div>
+      <div><h3>Follow Us</h3><a href="#footer">Facebook</a><a href="#footer">Instagram</a><a href="#footer">Twitter</a><a href="#footer">Linkedin</a></div>
+    </div>
+    <div class="credit">Created By <span>Lyli</span> | All Rights Reserved!</div>
+  </footer>
+
+</body>
+</html>
